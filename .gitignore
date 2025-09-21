@@ -1,0 +1,15 @@
+# Build output
+/target/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Maven
+*.iml
+.idea/
